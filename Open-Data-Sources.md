@@ -7,10 +7,10 @@
 - http://www.census.gov/developers/
 
 # silo'd APIs
-- crimes
 - snowplow tracker
-- http://www.crimemapping.com/map.aspx?aid=34371fd3-244f-458b-a97c-c89ebcd53d01
-- http://www.crimemapping.com/map.aspx?aid=236c9b4f-b895-483c-a234-67740eeb0c06
+- crimes: 
+ - http://www.crimemapping.com/map.aspx?aid=34371fd3-244f-458b-a97c-c89ebcd53d01
+ - http://www.crimemapping.com/map.aspx?aid=236c9b4f-b895-483c-a234-67740eeb0c06
 
 # potential API or other content sources
 - http://www.healthmap.org/en/
